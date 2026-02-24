@@ -2,14 +2,25 @@ package activity2;
 
 public class Main {
     public static void main(String[] args) {
-    
+        // 1. Demonstrate Student class
+        System.out.println("Initial Student Count: " + Student.getTotalStudents());
 
+        Student s1 = new Student(101, "Alice", "Joy", "Smith", "Female", "alice@univ.edu");
+        Student s2 = new Student(102, "Bob", "Ray", "Jones", "Male", "bob@univ.edu");
+        Student s3 = new Student(103, "Charlie", "Lee", "Brown", "Non-Binary", "charlie@univ.edu");
 
-        Student studentName1 = new Student(1, "John", "A.", "Doe", "Male", "john.doe@example.com");
-        Student studentName2 = new Student(2, "Jane", "B.", "Smith", "Female", "jane.smith@example.com");
-        Student studentName3 = new Student(3, "Bob", "C.", "Johnson", "Male", "bob.johnson@example.com");
+        System.out.println("Student Count after creation: " + Student.getTotalStudents());
+        System.out.println("\n--- Individual Student Info ---");
+        s1.displayStudentInfo();
 
-        Student[] students = { studentName1, studentName2, studentName3 };
-        System.out.println("Total Students: " + students.length);
+        // 2. Demonstrate Course class
+        System.out.println("University Name: " + Course.getSchoolName());
+
+        Course javaCourse = new Course("CS101", "Introduction to Programming");
+        javaCourse.enrollStudent(s1);
+        javaCourse.enrollStudent(s2);
+
+        System.out.println("\n--- Course Details ---");
+        javaCourse.displayCourseInfo();
     }
 }

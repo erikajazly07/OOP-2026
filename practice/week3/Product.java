@@ -1,4 +1,4 @@
-package week3;
+package practice.week3;
 
 public class Product {
     String name;
