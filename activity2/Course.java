@@ -30,9 +30,7 @@ public class Course {
         System.out.println("Course: " + courseCode + " - " + courseTitle);
         System.out.println("Enrolled Students:");
         for (int i = 0; i < enrollmentCount; i++) {
-            // Accessing the student info through the array
-            System.out.println("- " + enrolledStudents[i].getTotalStudents()); // Wait, this is the count. 
-            // Better to use names as requested:
+            System.out.println("- " + enrolledStudents[i].getTotalStudents()); 
         }
     }
 

@@ -13,11 +13,11 @@ public class App {
         ArrayList<BankAccount> accounts = new ArrayList<>();
         loadAccounts(accounts);
 
-        // User login flow
+        // User login
         Scanner sc = new Scanner(System.in);
         System.out.println("WELCOME TO JAVA ATM");
         System.out.println("Enter account number to proceed:");
-        String acctNo = sc.nextLine().trim(); // Trim whitespace from input
+        String acctNo = sc.nextLine().trim();
         System.out.println("Enter PIN:");
         int pin = sc.nextInt();
 
@@ -40,7 +40,6 @@ public class App {
         sc.close();
     }
 
-    // Transaction menu and logic
     public static void beginTransaction(BankAccount account, ArrayList<BankAccount> accounts) {
         Scanner sc = new Scanner(System.in);
         int choice;
@@ -86,13 +85,12 @@ public class App {
         sc.close();
     }
 
-    // Load accounts from accounts.csv
     public static void loadAccounts(ArrayList<BankAccount> accounts) {
         try (Scanner reader = new Scanner(new File("accounts.csv"))) {
-            reader.nextLine(); // Skip header row
+            reader.nextLine(); 
             while (reader.hasNextLine()) {
                 String[] cols = reader.nextLine().split(",");
-                String acctNo = cols[0].trim(); // Trim whitespace from CSV data
+                String acctNo = cols[0].trim(); 
                 String fullName = cols[1].trim();
                 float balance = Float.parseFloat(cols[2]);
                 int pin = Integer.parseInt(cols[3]);
@@ -109,12 +107,9 @@ public class App {
         }
     }
 
-    // Save updated accounts to accounts.csv
     public static void saveAccounts(ArrayList<BankAccount> accounts) {
         try (PrintWriter writer = new PrintWriter(new File("accounts.csv"))) {
-            // Write header
             writer.println("Account No,Full Name,Balance,PIN");
-            // Write each account's data
             for (BankAccount acc : accounts) {
                 writer.printf("%s,%s,%.2f,%d%n",
                         acc.getAcctNo(),
