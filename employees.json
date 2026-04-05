@@ -19,5 +19,12 @@
     "name": "PLOYYD",
     "employeeId": "45311",
     "type": "HOURLY"
+  },
+  {
+    "hoursWorked": 40,
+    "hourlyRate": 25.5,
+    "name": "LENI",
+    "employeeId": "55666",
+    "type": "HOURLY"
   }
 ]
