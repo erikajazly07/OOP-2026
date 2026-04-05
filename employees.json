@@ -1,0 +1,23 @@
+[
+  {
+    "baseSalary": 10000.0,
+    "bonus": 50000.0,
+    "name": "ERIKA",
+    "employeeId": "E2510",
+    "type": "SALARIED"
+  },
+  {
+    "hoursWorked": 8,
+    "hourlyRate": 80.0,
+    "name": "LUCY",
+    "employeeId": "12345",
+    "type": "HOURLY"
+  },
+  {
+    "hoursWorked": 10,
+    "hourlyRate": 50.0,
+    "name": "PLOYYD",
+    "employeeId": "45311",
+    "type": "HOURLY"
+  }
+]
