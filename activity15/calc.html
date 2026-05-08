@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Calculator</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #F2EBE2; 
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 280px;
+        }
+
+        h2 {
+            color: #8F9779;
+            margin-top: 0;
+            text-align: center;
+            font-size: 1.2rem;
+        }
+
+        #output {
+            background-color: #f9f9f9;
+            border: 1px solid #D2B48C;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 20px;
+            text-align: right;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #555;
+            min-height: 30px;
+        }
+
+        /*Button Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        button {
+            background-color: #8F9779; 
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.1s active;
+        }
+
+        button:hover {
+            background-color: #758268;
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        /*style for Equals and Clear */
+        #btnequal {
+            background-color: #D2B48C; 
+            color: #fff;
+        }
+        
+        #btnequal:hover {
+            background-color: #c4a47a; /* equals */
+        }
+
+        #btnclear {
+            background-color: #f44336; /* clear */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Basic Calculator</h2>
+        <div id="output">0</div>
+
+        <div class="grid">
+            <button id="btn7">7</button>
+            <button id="btn8">8</button>
+            <button id="btn9">9</button>
+            <button id="btndivide">/</button>
+
+            <button id="btn4">4</button>
+            <button id="btn5">5</button>
+            <button id="btn6">6</button>
+            <button id="btnmultiply">x</button>
+
+            <button id="btn1">1</button>
+            <button id="btn2">2</button>
+            <button id="btn3">3</button>
+            <button id="btnminus">-</button>
+
+            <button id="btn0">0</button>
+            <button id="btnclear">C</button>
+            <button id="btnequal">=</button>
+            <button id="btnplus">+</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
