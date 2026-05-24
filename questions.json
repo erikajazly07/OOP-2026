@@ -1,0 +1,32 @@
+[
+  {
+    "options": [
+      "Polymorphism",
+      "Encapsulation",
+      "Inheritance",
+      "Abstraction"
+    ],
+    "correctOption": "B",
+    "type": "MultipleChoice",
+    "prompt": "Which OOP principle is achieved by hiding data behind private accessors?",
+    "points": 5
+  },
+  {
+    "correctAnswer": false,
+    "type": "TrueFalse",
+    "prompt": "Java ServerSockets can handle multiple clients without spawning separate threads.",
+    "points": 3
+  },
+  {
+    "options": [
+      "O(N)",
+      "O(log N)",
+      "O(1)",
+      "O(N log N)"
+    ],
+    "correctOption": "C",
+    "type": "MultipleChoice",
+    "prompt": "What is the time complexity of looking up a record inside a HashMap by key?",
+    "points": 5
+  }
+]
