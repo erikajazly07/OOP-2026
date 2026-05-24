@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Utang List App</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #F2EBE2;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 380px;
+            max-width: 90%;
+            text-align: center; 
+        }
+
+        h2 { color: #8F9779; margin-bottom: 20px; }
+
+        input {
+            width: calc(100% - 22px);
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #D2B48C;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .btn-main {
+            background-color: #8F9779;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.3s;
+        }
+
+        .btn-main:hover { background-color: #758268; }
+
+        #utang-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .debt-item {
+            border-bottom: 1px solid #eee;
+            padding: 10px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .paid-text { text-decoration: line-through; color: gray; }
+
+        .action-btns button {
+            padding: 5px 10px;
+            margin-left: 5px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        .paid-btn { background-color: #4CAF50; color: white; }
+        .del-btn { background-color: #f44336; color: white; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Debt List App</h2>
+        <input type="text" id="txt-name" placeholder="Name">
+        <input type="number" id="txt-amount" placeholder="Amount">
+        
+        <button class="btn-main" id="btn-add">Add Utang</button>
+        
+        <ul id="utang-list">
+            </ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
